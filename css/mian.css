@@ -1,0 +1,438 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+header {
+  width: 100%;
+  background-image: url("https://ea-travel.uz/images/uzbekistan-nature-tourism-banner.jpg");
+  background-position: center;
+  background-size: cover;
+}
+nav {
+  padding: 20px 0px;
+}
+
+nav .container {
+  display: flex;
+  justify-content: space-between;
+}
+
+
+
+nav .container .logo h1{
+    color: white;
+   
+}
+
+
+nav .container .links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  list-style: none;
+  font-weight: 700;
+  font-family: monospace;
+  font-size: 20px;
+}
+
+nav .container .links a {
+  text-decoration: none;
+  padding: 4px 6px;
+  border-top-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+  color: white;
+}
+
+nav .container .links .SIGN {
+  color: gold;
+}
+
+nav .container .logo h1 span {
+  color: gold;
+}
+
+.hero .container {
+  text-align: center;
+  margin-top: 70px;
+  margin-bottom: 150px;
+}
+
+.hero .container h1 {
+  margin: 0 auto;
+  width: 58%;
+  font-size: 64px;
+  margin-bottom: 40px;
+  color: white;
+}
+
+.hero .container p {
+  color: white;
+font-weight: 700;
+  margin-bottom: 40px;
+  font-size: 30px;
+}
+
+.hero .container .btn button {
+  padding: 15px 20px;
+  background-color: #ffc800;
+  border: none;
+  border-radius: 5px;
+  margin-bottom: 100px;
+}
+
+.sectionone .container {
+  margin-bottom: 50px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.sectionone .container .image {
+  width: 45%;
+}
+
+.sectionone .container .image img {
+  width: 100%;
+}
+
+.sectionone .container .info h1 {
+  font-size: 50px;
+  margin-bottom: 10px;
+  color: darkblue;
+}
+
+.sectionone .container .info h5 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.sectionone .container .info p {
+  width: 43%;
+  font-size: 15px;
+  margin-bottom: 10px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+.sectionone .container .info i {
+  color: #ffc800;
+}
+
+.sectionTwo {
+  background-color: #040e27;
+}
+
+.sectionTwo .container {
+  padding: 40px;
+  margin-bottom: 20px;
+}
+.sectionTwo .container .cards {
+  display: flex;
+  justify-content: space-between;
+}
+.sectionTwo .container .cards .card1 {
+  color: white;
+}
+
+.sectionTwo .container .cards .card2 button {
+  padding: 10px 70px;
+  color: wheat;
+  background: transparent;
+  border: 1px solid wheat;
+  color: wheat;
+  border-radius: 6px;
+}
+.sectionTwo .container .cards .card3 button {
+  border: 1px solid wheat;
+  background: transparent;
+  color: wheat;
+  padding: 10px 50px;
+  border-radius: 6px;
+}
+.sectionTwo .container .cards .card4 button {
+  border: 1px solid wheat;
+  background: transparent;
+
+  color: wheat;
+  border-radius: 6px;
+
+  padding: 10px 50px;
+}
+.sectionTwo .container .cards .card5 button {
+  padding: 12px 30px;
+  color: darkblue;
+  background-color: #ffc800;
+  border: none;
+  border-radius: 6px;
+}
+
+.sectionthree .container .typing {
+  margin-bottom: 100px;
+}
+.sectionthree .container .typing h2 {
+  font-size: 50px;
+  margin-bottom: 8px;
+}
+
+.sectionthree .container .typing h5 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.sectionthree .container {
+  margin-top: ;
+}
+.sectionthree .container .images {
+  padding: 60px 0px;
+  width: 28%;
+  background-image: url("https://data.daryo.uz/media/cache/2018/03/1515978114-680x456.jpg");
+}
+.sectionthree .container .images1 {
+  padding: 60px 0px;
+  width: 28%;
+  background-image: url("https://www.success.com/wp-content/uploads/2024/12/why-you-should-travel-to-st-martin-FredP-Shutterstock-social.jpg");
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding-top: 260px;
+}
+
+.sectionthree .container .images2 {
+  padding: 60px 0px;
+  width: 28%;
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu-2ena6U9EuFSJiRe67Mp6PNkv_YqFQ84pg&s");
+  color: white;
+  background-size: cover;
+  text-align: center;
+  padding-top: 260px;
+}
+
+.sectionthree .container .images3 {
+  padding: 60px 0px;
+  width: 28%;
+  background-image: url("https://cdn.britannica.com/87/93987-050-779DFE3F/Boats-harbour-Marcel-Cove-Lesser-Antilles-Saint-Martin.jpg");
+  color: white;
+  background-size: cover;
+  text-align: center;
+  padding-top: 260px;
+  margin-bottom: 50px;
+}
+
+.sectionthree .container .images4 {
+  padding: 60px 0px;
+  width: 28%;
+  background-image: url("https://cdn.sanity.io/images/nxpteyfv/goguides/0461eb5084b1c686035cd4d174997ab31c42bb95-1600x1066.jpg");
+  color: white;
+  background-size: cover;
+  text-align: center;
+  padding-top: 260px;
+  margin-bottom: 50px;
+}
+
+.sectionthree .container .images5 {
+  padding: 60px 0px;
+  width: 28%;
+  background-image: url("https://islanddreams.travel/wp-content/uploads/2024/11/st-martin-st-maarten-beach-blue-sea-1080x675.jpg");
+  color: white;
+  background-size: cover;
+  text-align: center;
+  padding-top: 260px;
+  margin-bottom: 50px;
+}
+
+.sectionthree .container .row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.sectionthree .container .images .card {
+  text-align: center;
+  padding-top: 200px;
+}
+
+.sectionthree .container .images .card span {
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: gold;
+}
+.sectionthree .container .images .card h4 {
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: white;
+}
+
+.sectionthree .container .images1 .card span {
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: gold;
+}
+.sectionthree .container .images2 .card span {
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: gold;
+}
+.sectionthree .container .images3 .card span {
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: gold;
+}
+.sectionthree .container .images4 .card span {
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: gold;
+}
+.sectionthree .container .images5 .card span {
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: gold;
+}
+
+.section4 .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.section4 {
+  background-color: #040e27;
+  color: white;
+}
+
+.section4 .container {
+  padding: 30px 0px;
+  margin-bottom: 50px;
+}
+.section4 .container .typing h1 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.section4 .container .typing p {
+  width: 330px;
+  margin-bottom: 10px;
+}
+
+.section4 .container .btns .email {
+  padding: 10px 100px;
+  border-radius: 6px;
+}
+
+.section4 .container .btns .btn {
+  padding: 10px 30px;
+  background-color: gold;
+  border-radius: 6px;
+}
+
+.section5 .container {
+  margin-bottom: 50px;
+}
+.section5 .container .typing {
+  margin-bottom: 30px;
+}
+.section5 .container .card {
+  background-image: url("https://tiu-edu.uz/media/uploads/2024/02/07/uzbekistan.jpg");
+  padding-top: 300px;
+  width: 25%;
+  text-align: center;
+}
+
+.section5 .container .card1 {
+  background-image: url("https://islanddreams.travel/wp-content/uploads/2024/11/st-martin-st-maarten-beach-blue-sea-1080x675.jpg");
+  padding-top: 300px;
+  width: 25%;
+  text-align: center;
+}
+.section5 .container .card2 {
+  background-image: url("https://cdn.sanity.io/images/nxpteyfv/goguides/0461eb5084b1c686035cd4d174997ab31c42bb95-1600x1066.jpg");
+  padding-top: 300px;
+  width: 25%;
+  text-align: center;
+  background-position: center;
+}
+.section5 .container .cards {
+  display: flex;
+  justify-content: space-between;
+}
+.section5 .container .cards .card h3 {
+  padding-bottom: 30px;
+  color: white;
+}
+
+.section5 .container .cards .card1 h3 {
+  padding-bottom: 30px;
+  color: white;
+  background-image: url("https://content-8.foto.my.mail.ru/mail/hasan-siddiqov/_myphoto/i-13.jpg");
+}
+.section5 .container .cards .card2 h3 {
+  padding-bottom: 30px;
+  color: white;
+}
+
+footer {
+  padding: 30px 0px;
+  background-color: #040e27;
+  color: white;
+}
+
+footer .cards .card {
+  width: 350px;
+}
+
+footer .cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+footer .cards .card p {
+  margin-top: 10px;
+}
+
+footer .cards .card h4 {
+  margin-top: 10px;
+}
+
+footer .cards .card1 {
+  margin-top: 20px;
+}
+footer .cards .card2 p {
+  width: 350px;
+  margin-bottom: 10px;
+}
+
+footer .cards .card2 form {
+  padding: 8px 0px;
+  width: 75%;
+  border: 1px solid white;
+}
+
+footer .cards .card2 form .input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  margin-left: 10px;
+}
+
+footer .cards .card2 form button {
+  padding: 3px 3px;
+  background-color: #ffc800;
+  border: none;
+  border-top-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+}
+
+
+
+footer .logo h1 span{
+    color: #ffc800;
+}
